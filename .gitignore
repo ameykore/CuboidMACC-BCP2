@@ -8,6 +8,7 @@ venv/
 .aws/
 .codex/
 .agents/
+/build.log
 
 # VS Code settings and workspace files
 .vscode/
