@@ -114,4 +114,6 @@ Example test:
 cmake -S . -B build-debug \
     -DCMAKE_BUILD_TYPE=Debug \
     -DGUROBI_DIR="$GUROBI_HOME"
+    or
+    cmake --build build-debug --target bcp2-mapf --parallel 2
 ```
