@@ -97,6 +97,8 @@ From the bcp2-mapf repository root:
 ``` bash
 cmake -DGUROBI_DIR="$GUROBI_HOME" -B build .
 cmake --build build --target bcp2-mapf --parallel
+or
+cmake --build build --target bcp2-mapf --parallel 1 2>&1 | tee build.log
 #The executable should be:
 build/bcp2-mapf
 ```
